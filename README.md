@@ -28,8 +28,8 @@ Taller de *Programación Orientada a Aspectos, GitFlow y Clean Code*.
 - Node.js ≥ 20.12 y npm
 
 ```bash
-git clone https://github.com/saradejesu/planetary-samples-api.git
-cd planetary-samples-api
+git clone https://github.com/saradejesu/planetary-samples-nestjs.git
+cd planetary-samples-nestjs
 npm install
 cp .env.example .env      # configurar variables locales/privadas (ignorado en Git)
 npm run start:dev         # modo desarrollo con ts-node
